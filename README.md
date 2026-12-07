@@ -14,7 +14,7 @@ Desenvolvendo soluções, aprendendo continuamente e transformando ideias em có
 
 <br>
 
-<a href="https://www.linkedin.com/">
+<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/levi-vieira-ti/)">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://github.com/LeviDeveloper-tech">
@@ -73,11 +73,11 @@ Estou aberto a oportunidades, colaborações e novos desafios na área de tecnol
 
 <div align="center">
 
-<a href="https://www.linkedin.com/">
+<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/levi-vieira-ti/)">
   <img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:SEU_EMAIL">
+<a href="mailto:levi.mvieira5@gmail.com">
   <img src="https://img.shields.io/badge/Email-Entre%20em%20contato-D14836?style=flat-square&logo=gmail&logoColor=white" />
 </a>
 
